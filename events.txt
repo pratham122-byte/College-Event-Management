@@ -14,3 +14,13 @@ Event 3:
 Event Name: Sports Day
 Event ID: E103
 Description: Inter-department sports competitions.
+
+Event 4:
+Event Name: Project Exhibition
+Event ID: E104
+Description: Students display their academic projects.
+
+Event 5:
+Event Name: Alumni Meet
+Event ID: E105
+Description: Interaction with former students.
