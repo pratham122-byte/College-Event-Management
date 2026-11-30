@@ -1,0 +1,9 @@
+COLLEGE EVENT REGISTRATION SYSTEM
+
+Student Name: Pratham Kamath
+
+Register Number: MCA006
+
+Event Name: Technical Fest
+
+Registration Date: 30-11-2026
