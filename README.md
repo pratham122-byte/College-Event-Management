@@ -17,3 +17,13 @@ This project manages:
 - Git
 - GitHub
 - VS Code
+
+## Project Development Team
+
+Developer Name: Pratham Kamath
+
+Role: Student Developer
+
+Project: College Event Management System
+
+Department: MCA
