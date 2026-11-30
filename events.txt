@@ -1,0 +1,16 @@
+COLLEGE EVENT DETAILS
+
+Event 1:
+Event Name: Technical Fest
+Event ID: E101
+Description: Coding competitions and technical activities.
+
+Event 2:
+Event Name: Cultural Fest
+Event ID: E102
+Description: Dance, music and cultural performances.
+
+Event 3:
+Event Name: Sports Day
+Event ID: E103
+Description: Inter-department sports competitions.

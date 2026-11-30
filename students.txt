@@ -1,0 +1,26 @@
+STUDENT REGISTRATION DETAILS
+
+Student 1:
+Name: Rahul
+Register Number: MCA001
+Event: Technical Fest
+
+Student 2:
+Name: Priya
+Register Number: MCA002
+Event: Cultural Fest
+
+Student 3:
+Name: Aditya
+Register Number: MCA003
+Event: Sports Day
+
+Student 4:
+Name: Sneha
+Register Number: MCA004
+Event: Technical Fest
+
+Student 5:
+Name: Kiran
+Register Number: MCA005
+Event: Cultural Fest
